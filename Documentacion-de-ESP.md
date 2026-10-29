@@ -1,4 +1,4 @@
-Welcome to the Interfaces-de-Hardware wiki!
+Esta wiki incluye los 4 videos de las practicas y tambien el video de la distancia de comunicacion.
 <img width="1070" height="323" alt="clipboard_2026-10-27_13-11" src="https://github.com/user-attachments/assets/53c23316-f6e0-49ff-8f03-c2c32bdf7fcd" />
 
 https://github.com/user-attachments/assets/077f512b-7638-4d13-ad6f-f28871f5b559
